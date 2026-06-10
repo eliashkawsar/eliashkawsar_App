@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>marketing Archives - Eliash Kawsar :: Web Designer And Developer</title>
+	<atom:link href="/portfolio-tag/marketing/feed/" rel="self" type="application/rss+xml" />
+	<link>/portfolio-tag/marketing/</link>
+	<description>website designer and developer &#124; WordPress Developer &#124; WordPress Woo-commerce Website Developer</description>
+	<lastBuildDate>Mon, 25 Nov 2019 16:05:55 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.4.1</generator>
+
+<image>
+	<url>/wp-content/uploads/2023/04/capital-it-simple-favicon.png</url>
+	<title>marketing Archives - Eliash Kawsar :: Web Designer And Developer</title>
+	<link>/portfolio-tag/marketing/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>UX Design for Tubus</title>
+		<link>/portfolio/ux-design-for-tubus/</link>
+					<comments>/portfolio/ux-design-for-tubus/#respond</comments>
+		
+		<dc:creator><![CDATA[Capital IT]]></dc:creator>
+		<pubDate>Mon, 25 Nov 2019 16:05:55 +0000</pubDate>
+				<guid isPermaLink="false">http://wpdemo.archiwp.com/onum/?post_type=ot_portfolio&#038;p=1470</guid>
+
+					<description><![CDATA[<p>Published November 22, 2019 Category Development / Media client Oceanthemes 01. The Challenge &#038; Solution O One of the principal decisions that startup owners have to make is whether or not to engage in SEO. One common consideration is the cost of investing in an SEO campaign versus possible returns. Another is the daunting list [&#8230;]</p>
+<p>The post <a href="/portfolio/ux-design-for-tubus/">UX Design for Tubus</a> appeared first on <a href="/">Eliash Kawsar :: Web Designer And Developer</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="1470" class="elementor elementor-1470">
+									<section class="elementor-section elementor-top-section elementor-element elementor-element-59e30d6 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="59e30d6" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-extended">
+					<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-e043730 ot-flex-column-vertical" data-id="e043730" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-2f095eb elementor-widget elementor-widget-heading" data-id="2f095eb" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.17.0 - 08-11-2023 */
+.elementor-heading-title{padding:0;margin:0;line-height:1}.elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-widget-heading .elementor-heading-title.elementor-size-xl{font-size:39px}.elementor-widget-heading .elementor-heading-title.elementor-size-xxl{font-size:59px}</style><span class="elementor-heading-title elementor-size-default">Published</span>		</div>
+				</div>
+				<div class="elementor-element elementor-element-cb24b7e elementor-widget elementor-widget-heading" data-id="cb24b7e" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<span class="elementor-heading-title elementor-size-default">November 22, 2019</span>		</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-620d7e3 ot-flex-column-vertical" data-id="620d7e3" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-26df163 elementor-widget elementor-widget-heading" data-id="26df163" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<span class="elementor-heading-title elementor-size-default">Category</span>		</div>
+				</div>
+				<div class="elementor-element elementor-element-a2db57c elementor-widget elementor-widget-heading" data-id="a2db57c" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<span class="elementor-heading-title elementor-size-default">Development / Media</span>		</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-76a213e ot-flex-column-vertical" data-id="76a213e" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-3fe5b8d elementor-widget elementor-widget-heading" data-id="3fe5b8d" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<span class="elementor-heading-title elementor-size-default">client</span>		</div>
+				</div>
+				<div class="elementor-element elementor-element-5bec182 elementor-widget elementor-widget-heading" data-id="5bec182" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<span class="elementor-heading-title elementor-size-default">Oceanthemes</span>		</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-bfec047 ot-flex-column-vertical" data-id="bfec047" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-6f08e01 elementor-widget elementor-widget-otsocialshare" data-id="6f08e01" data-element_type="widget" data-widget_type="otsocialshare.default">
+				<div class="elementor-widget-container">
+			<div class="otf-social-share clearfix shape-circle"><a class="share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=%2Fportfolio%2Fux-design-for-tubus%2F" target="_blank"><i class="fab fa-facebook-f"></i></a><a class="share-twitter" href="https://twitter.com/intent/tweet?text=UX+Design+for+Tubus&amp;url=%2Fportfolio%2Fux-design-for-tubus%2F&amp;via=Eliash Kawsar :: Web Designer And Developer" target="_blank"><i class="fab fa-twitter"></i></a><a class="share-pinterest" href="https://pinterest.com/pin/create/button/?url=%2Fportfolio%2Fux-design-for-tubus%2F&amp;media=https://graphicsgallery.net/wp-content/uploads/2019/10/project-8.jpg&amp;description=UX+Design+for+Tubus" data-pin-custom="true" target="_blank"><i class="fab fa-pinterest-p"></i></a><a class="share-email" href="mailto:?Subject=UX+Design+for+Tubus&amp;Body=I%20saw%20this%20and%20thought%20of%20you!%20 %2Fportfolio%2Fux-design-for-tubus%2F"><i class="fa fa-envelope"></i></a></div>		</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-2864fb7 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2864fb7" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-85bdb84 ot-flex-column-vertical" data-id="85bdb84" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-4283e0b elementor-widget elementor-widget-image" data-id="4283e0b" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.17.0 - 08-11-2023 */
+.elementor-widget-image{text-align:center}.elementor-widget-image a{display:inline-block}.elementor-widget-image a img[src$=".svg"]{width:48px}.elementor-widget-image img{vertical-align:middle;display:inline-block}</style>												<img fetchpriority="high" decoding="async" width="1170" height="700" src="/wp-content/uploads/2019/11/project9-image.jpg" class="attachment-full size-full wp-image-1743" alt="" srcset="/wp-content/uploads/2019/11/project9-image.jpg 1170w, /wp-content/uploads/2019/11/project9-image-300x179.jpg 300w, /wp-content/uploads/2019/11/project9-image-1024x613.jpg 1024w, /wp-content/uploads/2019/11/project9-image-768x459.jpg 768w, /wp-content/uploads/2019/11/project9-image-870x520.jpg 870w" sizes="(max-width: 1170px) 100vw, 1170px" />															</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-8bc03e5 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="8bc03e5" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-65268c5 ot-flex-column-vertical" data-id="65268c5" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-53858e8 elementor-widget elementor-widget-heading" data-id="53858e8" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default"><span class="normal">01.</span> The Challenge & Solution</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-ee11748 elementor-widget elementor-widget-text-editor" data-id="ee11748" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.17.0 - 08-11-2023 */
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:#69727d;color:#fff}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap{color:#69727d;border:3px solid;background-color:transparent}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap{margin-top:8px}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap-letter{width:1em;height:1em}.elementor-widget-text-editor .elementor-drop-cap{float:left;text-align:center;line-height:1;font-size:50px}.elementor-widget-text-editor .elementor-drop-cap-letter{display:inline-block}</style>				<p><span class="drop-cap"><span class="drop-cap-letter">O</span></span> One of the principal decisions that startup owners have to make is whether or not to engage in SEO. One common consideration is the cost of investing in an SEO campaign versus possible returns. Another is the daunting list of SEO terminologies, which may overwhelm newcomers to the e-commerce and website scene. If you are a new online entrepreneur but are not convinced of the benefits of SEO, then this article is for you! Here are some of the reasons why SEO is important and why you should consider it as a marketing technique. <span class="text-dark medium">SEO is less expensive than other online marketing approaches.</span> It also offers higher reward rates when compared to other techniques such as social media marketing, pay per click advertising, and email marketing. While you may need to defray a substantial amount to cover initial SEO planning and processes that include website design, programming, and strategizing, you can be sure to get faster and more long-term results.</p><blockquote><p>“I cannot give you the formula for success, but I can give you the formula for failure.<br />It is: Try to please everybody.”<br /><cite>– Herbert Bayard Swope</cite></p></blockquote>						</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-62d9cd5 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="62d9cd5" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-extended">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-beb22c6 ot-flex-column-vertical" data-id="beb22c6" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-c1db1fc elementor-widget elementor-widget-image" data-id="c1db1fc" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" width="570" height="420" src="/wp-content/uploads/2019/11/project-image2.jpg" class="attachment-full size-full wp-image-1672" alt="" srcset="/wp-content/uploads/2019/11/project-image2.jpg 570w, /wp-content/uploads/2019/11/project-image2-300x221.jpg 300w" sizes="(max-width: 570px) 100vw, 570px" />															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-333d51d ot-flex-column-vertical" data-id="333d51d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-48b40bd elementor-widget elementor-widget-image" data-id="48b40bd" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" width="570" height="420" src="/wp-content/uploads/2019/11/project-image3.jpg" class="attachment-full size-full wp-image-1673" alt="" srcset="/wp-content/uploads/2019/11/project-image3.jpg 570w, /wp-content/uploads/2019/11/project-image3-300x221.jpg 300w" sizes="(max-width: 570px) 100vw, 570px" />															</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+				<div class="elementor-element elementor-element-03f123d elementor-widget elementor-widget-heading" data-id="03f123d" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default"><span class="normal">02.</span> Working Process</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-c444f53 elementor-widget elementor-widget-text-editor" data-id="c444f53" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p>One SEO component called off-site SEO ensures that users of external pages or of social media can find your website. Being optimized for SEO increases the site’s potential to draw customers from other platforms other than the search engine. For instance, when you post content and links to your page on Facebook or Twitter, you are able to promote your website and attract more customers. One of the main goals of SEO is to attract the targeted audience through organic searches. The number of visitors to your site influences <a class="underline" href="#">your sales and subscriptions.</a> It also promotes the marketing of your products and services. Increased inbound traffic is always good for business because it equates to more conversion opportunities.</p><p>Some SEO-related tools such as the Google Keyword Planner and Google Analytics provide quantitative data to help you understand your market, analyze the trends, and know your competitors’ standings. It helps you identify popular and valuable keywords so you can decide how to structure or revise your content.</p>						</div>
+				</div>
+				<div class="elementor-element elementor-element-45086bd elementor-widget elementor-widget-image" data-id="45086bd" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="1173" height="550" src="/wp-content/uploads/2019/11/project-image4.jpg" class="attachment-full size-full wp-image-1674" alt="" srcset="/wp-content/uploads/2019/11/project-image4.jpg 1173w, /wp-content/uploads/2019/11/project-image4-300x141.jpg 300w, /wp-content/uploads/2019/11/project-image4-1024x480.jpg 1024w, /wp-content/uploads/2019/11/project-image4-768x360.jpg 768w" sizes="(max-width: 1173px) 100vw, 1173px" />															</div>
+				</div>
+				<div class="elementor-element elementor-element-9069229 elementor-widget elementor-widget-heading" data-id="9069229" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default"><span class="normal">03.</span> Perfect Result</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-40184a1 elementor-widget elementor-widget-text-editor" data-id="40184a1" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							Implementing SEO strategies help you to rank higher on the search engine’s results page (SERP). This means that when your target customers search for products and services that your industry offers, they are <span class="text-primary">likely to find your website.</span> When you repeatedly appear on the SERP, users become aware of your site and your business. This increases the chances of landing potential customers on your webpages. <span class="text-dark medium">SEO is less expensive than other online marketing approaches.</span> It also offers higher reward rates when compared to other techniques such as social media marketing, pay per click advertising, and email marketing.						</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+							</div>
+		<p>The post <a href="/portfolio/ux-design-for-tubus/">UX Design for Tubus</a> appeared first on <a href="/">Eliash Kawsar :: Web Designer And Developer</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>/portfolio/ux-design-for-tubus/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

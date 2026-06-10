@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>
+	Comments on: UX Design for Tubus	</title>
+	<atom:link href="/portfolio/ux-design-for-tubus/feed/" rel="self" type="application/rss+xml" />
+	<link>/portfolio/ux-design-for-tubus/</link>
+	<description>website designer and developer &#124; WordPress Developer &#124; WordPress Woo-commerce Website Developer</description>
+	<lastBuildDate>Mon, 25 Nov 2019 16:05:55 +0000</lastBuildDate>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.4.1</generator>
+</channel>
+</rss>
